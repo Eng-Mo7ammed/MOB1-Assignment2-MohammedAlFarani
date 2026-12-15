@@ -1,0 +1,7 @@
+<resources>
+    <color name="screen">#151B17</color>
+    <color name="main_text">#F0F5EF</color>
+    <color name="secondary_text">#C5D2C5</color>
+    <color name="card_even">#232C25</color>
+    <color name="card_odd">#303D33</color>
+</resources>
